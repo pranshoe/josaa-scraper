@@ -1,0 +1,26 @@
+IITs:
+Bombay
+Delhi
+Kanpur
+Madras
+Kharagpur
+Roorkee
+Guwahati
+Hyderabad
+Varanasi
+Indore
+
+NITs:
+Tiruchirappalli
+Warangal
+Surathkal
+Allahabad
+
+Branches:
+Computer Science
+Electrical
+Electronics
+
+Years:
+2024
+2023
